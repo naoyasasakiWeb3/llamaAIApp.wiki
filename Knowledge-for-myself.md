@@ -1,5 +1,5 @@
 ## Using Llama 2 with Huggingface for Model Fine-Tuning
-> Jan 16, 2024
+> Mar 26 2024
 
 ### Topic of Knowledge:
 - **Setting Up and Fine-Tuning Llama 2 Using Huggingface**
@@ -17,7 +17,7 @@ Luc Nguyen, a data scientist at Teradata Japan, demonstrates the process of sett
 [refer](https://medium.com/@lucnguyen_61589/llama-2-using-huggingface-part-1-3a29fdbaa9ed)
 
 ## Setting Up Local Llama2 with VectorStoreIndex
-> Date of Entry
+> April 2, 2024
 
 ### Topic of Knowledge:
 - **Configuration for Local Deployment of Llama2 with LlamaIndex**
