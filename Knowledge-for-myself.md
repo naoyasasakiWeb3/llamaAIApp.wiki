@@ -15,3 +15,20 @@
 Luc Nguyen, a data scientist at Teradata Japan, demonstrates the process of setting up, loading, and fine-tuning Llama 2 using Huggingface, highlighting the effective use of quantization to enhance model performance. This article is a valuable resource for developers looking to work with Llama 2 and Huggingface for advanced NLP tasks.
 
 [refer](https://medium.com/@lucnguyen_61589/llama-2-using-huggingface-part-1-3a29fdbaa9ed)
+
+## Setting Up Local Llama2 with VectorStoreIndex
+> Date of Entry
+
+### Topic of Knowledge:
+- **Configuration for Local Deployment of Llama2 with LlamaIndex**
+  - **Detailed Explanation**: This guide provides detailed instructions on setting up Llama2 models locally with LlamaIndex, specifically focusing on leveraging a vector store index for efficient document querying. It highlights the prerequisites, including having a decent GPU like an A100 with at least 40GB of memory, and signing into the Hugging Face hub for model access.
+
+### Key Points:
+- **Installation and Setup**: Steps include installing necessary libraries (`llama-index-llms-huggingface`, `llama-index-embeddings-huggingface`, `llama-index`, and `ipywidgets`) and ensuring access to Llama2 models on Hugging Face.
+- **Model and System Configuration**: Demonstrates configuring the Llama model with a specific focus on a query wrapper prompt designed to ensure the AI assistant adheres to specified output and language rules. Additionally, it includes setting up an embedding model for document processing.
+- **Data Preparation and Indexing**: Instructions for downloading example data, loading documents using `SimpleDirectoryReader`, and creating a `VectorStoreIndex` from the loaded documents for efficient querying.
+- **Querying and Streaming Support**: Examples of querying the index for specific information with detailed outputs and implementing streaming support to display results progressively, enhancing the user experience for large responses.
+
+This guide serves as a comprehensive walkthrough for developers looking to utilize Llama2 models with LlamaIndex locally, providing a clear path from setup to execution for document querying applications.
+
+[refer](https://docs.llamaindex.ai/en/stable/examples/vector_stores/SimpleIndexDemoLlama-Local/?h=llama2)
