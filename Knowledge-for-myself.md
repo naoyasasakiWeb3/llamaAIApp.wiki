@@ -32,3 +32,17 @@ Luc Nguyen, a data scientist at Teradata Japan, demonstrates the process of sett
 This guide serves as a comprehensive walkthrough for developers looking to utilize Llama2 models with LlamaIndex locally, providing a clear path from setup to execution for document querying applications.
 
 [refer](https://docs.llamaindex.ai/en/stable/examples/vector_stores/SimpleIndexDemoLlama-Local/?h=llama2)
+
+## Understanding `generate_kwargs` in Text Generation
+> April 3, 2024
+
+### Topic of Knowledge:
+- **`generate_kwargs`: Customizing Text Generation Parameters**
+  - **Detailed Explanation**: `generate_kwargs` is a dictionary used to specify additional arguments or settings for a generation model when generating text. This dictionary allows for customization of the generation process, incorporating parameters such as the temperature of generation (`temperature`), whether to sample (`do_sample`), and the threshold for top-p sampling (`top_p`), among others.
+
+### Key Points:
+- **Temperature (`temperature`)**: Controls the level of randomness during generation. Lower values lead to the selection of more confident (i.e., higher probability) tokens, while higher values increase the likelihood of choosing more random tokens.
+- **Sampling (`do_sample`)**: If set to True, the selection of tokens at each step is probabilistic. If False, the most probable token is selected (greedy decoding).
+- **Top-p Sampling (`top_p`)**: In nucleus sampling, only tokens with a cumulative probability exceeding this value are considered as candidates for the next token, allowing for control over the diversity of the generated text.
+
+`generate_kwargs` serves as a valuable tool for finely tuning the behavior of models during new text generation, offering significant flexibility in adjusting the generation process to achieve desired outcomes.
